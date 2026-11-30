@@ -27,8 +27,8 @@
 
 set -euo pipefail
 
-MUSE_SDK_PIN="ebefd65decf5380de46efa6524b1ae53641a29b6"
-# Pinned 2026-11-10T19:50:58Z: Tuya cloud skill: confirm risky switching and label it as cloud (#373)
+MUSE_SDK_PIN="11995aabfb415dd3818a0ab62234b8e0b6da4c46"
+# Pinned 2026-11-30T08:45:24Z: esp32: give the restart tasks room for the restart (4096 bytes) (#553)
 
 REPO="https://github.com/facebookincubator/muse-gadget-sdk"
 INSTALLER_URL="https://raw.githubusercontent.com/facebookincubator/muse-gadget-sdk/${MUSE_SDK_PIN}/linux/install.sh"
