@@ -27,8 +27,8 @@
 
 set -euo pipefail
 
-MUSE_SDK_PIN="ebefd65decf5380de46efa6524b1ae53641a29b6"
-# Pinned 2026-11-10T19:50:58Z: Tuya cloud skill: confirm risky switching and label it as cloud (#373)
+MUSE_SDK_PIN="1ed2f5a2947c51bb40540c769efc6a43d0131081"
+# Pinned 2026-12-04T19:49:31Z: esp32: optionally run remote OTA updates in a boot of their own (#605)
 
 REPO="https://github.com/facebookincubator/muse-gadget-sdk"
 INSTALLER_URL="https://raw.githubusercontent.com/facebookincubator/muse-gadget-sdk/${MUSE_SDK_PIN}/linux/install.sh"
